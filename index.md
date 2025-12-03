@@ -1,6 +1,6 @@
 Eian Reyes's Portfolio
 
-Hello!! My name is Eian Reyes and this is my homepage. I am Computer Science major and plan on graduating in 2029.
+Hello!! My name is Eian Reyes and this is my homepage. I am a Computer Science major at CSUF and plan on graduating in 2029.
 
 ## Favorite CPSC 120L Labs
 
