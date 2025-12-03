@@ -1,6 +1,7 @@
 Eian Reyes's Portfolio
 
 Hello!! My name is Eian Reyes and this is my homepage. I am a Computer Science major at CSUF and plan on graduating in 2029.
+This is the link to my github profile: https://github.com/EianRey
 
 ## Favorite CPSC 120L Labs
 
