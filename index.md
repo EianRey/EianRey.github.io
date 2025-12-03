@@ -6,7 +6,7 @@ Hello!! My name is Eian Reyes and this is my homepage. I am a Computer Science m
 
 * Lab 2, part-1
 
-  This was one of my favorite labs and very memorable to me because it was the first time I fully understood how to print out text onto the terminal, and how to take input from the user. This lab taught me how to prompt the user for an input,  how to assign that input value to a variable, and how to print out that variable alongside pre-written text.
+  This was one of my favorite labs and a very memorable oneto me because it was the first time I fully understood how to print out text onto the terminal, and how to take input from the user. This lab taught me how to prompt the user for an input,  how to assign that input value to a variable, and how to print out that variable alongside pre-written text.
 
 * Lab 8, part-2
 
