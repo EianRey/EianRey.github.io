@@ -11,7 +11,7 @@ This is the link to my github profile: https://github.com/EianRey
 
 * Lab 8, part-2
 
-  This was my second favorite lab. In this lab I used many nested for loops in order to print out a certain pattern. In order to get the pattern right I had to do trial and error to figure things like which loops need to be nested, how many iterations, the condition for the loop, and if the loop incremented or decremented after an iteration. This lab taught me a lot about loops.
+  This was my second favorite lab because of how much it taught about loops. In this lab I used many nested for loops in order to print out a certain pattern. In order to get the pattern right I had to do trial and error to figure things like which loops need to be nested, how many iterations, the condition for the loop, and if the loop incremented or decremented after an iteration. I really liked how this lab was challenging but not too stressful.
 
 * Lab 7, part-1
 
